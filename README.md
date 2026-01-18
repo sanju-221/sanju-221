@@ -2,7 +2,7 @@
 
 I'm Sanju, a DevOps engineer based in Kerala, India.
 
-Self-motivated DevOps Engineer with 4+ years of experience automating CI/CD pipelines and optimizing cloud-native infrastructure for scalability
+Self-motivated DevOps Engineer with 6+ years of IT experience and 4 years in automating CI/CD pipelines and optimizing cloud-native infrastructure for scalability
 
 About Me
 
